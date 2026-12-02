@@ -1,48 +1,74 @@
-# Agentic AI for Multimodal Medical Diagnosis
+# MediAgent AI – Agentic AI for Multimodal Medical Diagnosis
 
-This project presents a healthcare AI workflow that combines chest X-ray analysis, diabetes risk estimation, agent-based orchestration, explainability, and triage-oriented reporting in one Streamlit application.
+MediAgent AI is an academic healthcare research project that combines chest X-ray analysis, diabetes risk estimation, specialized AI agents, explainability, and triage-oriented reporting in one Streamlit application.
 
-## Links
+## 🚀 Live Demo
 
-- GitHub Repository: `https://github.com/kritika038/Agentic-AI-for-Multimodal-Medical-Diagnosis`
-- Live App: `https://agentic-ai-for-multimodal-medical-diagnosis-gph5znuag4uuswq6su.streamlit.app/`
-- Website Source: `docs/index.html`
+**Live Application:**  
+https://mediagent-nfumt38ewcnjtwdukcr3pm.streamlit.app/
 
-If the Streamlit app shows a sleep screen, wake it up and wait a short moment for the demo to load.
+**GitHub Repository:**  
+https://github.com/Khushiraghav12/MediAgent-AI
 
 ## What This Project Does
 
-- Analyzes chest X-ray input for pneumonia-oriented screening
-- Estimates diabetes risk from structured clinical measurements
-- Uses multiple specialized agents for intake, diagnosis, localization, severity, fusion, uncertainty, doctor guidance, and reporting
-- Produces a multimodal result with triage-focused guidance and explainability context
+- Analyzes chest X-ray images for pneumonia-oriented screening.
+- Estimates diabetes risk using structured clinical measurements.
+- Coordinates multiple specialized AI agents through an orchestrator.
+- Performs suspicious-region localization and severity estimation.
+- Combines imaging and clinical evidence using multimodal fusion.
+- Estimates uncertainty and generates triage-oriented reports.
+- Provides explainability context through heatmap visualization.
 
 ## Core Architecture
 
-- `app.py`: Streamlit entrypoint and user interface
-- `agents/case_orchestrator.py`: coordinates the full workflow
-- `agents/diagnosis_agent.py`: image-based diagnosis logic
-- `agents/localization_agent.py`: suspicious lung-region localization
-- `agents/severity_agent.py`: severity estimation
-- `agents/risk_agent.py`: diabetes-risk estimation from tabular inputs
-- `agents/fusion_agent.py`: multimodal evidence fusion
-- `agents/uncertainty_agent.py`: uncertainty handling and escalation logic
-- `agents/doctor_agent.py`: triage guidance generation
-- `agents/report_agent.py`: structured report generation
-- `utils/explainability.py`: heatmap and explanation support
-- `models/xray_model.pkl`: X-ray model artifact
-- `models/diabetes_model.pkl`: diabetes-risk model artifact
+| File / Folder | Description |
+|---|---|
+| `app.py` | Streamlit application and user interface |
+| `Agents/case_orchestrator.py` | Coordinates the complete AI workflow |
+| `Agents/diagnosis_agent.py` | Chest X-ray analysis |
+| `Agents/localization_agent.py` | Suspicious-region localization |
+| `Agents/severity_agent.py` | Severity estimation |
+| `Agents/risk_agent.py` | Diabetes risk estimation |
+| `Agents/fusion_agent.py` | Multimodal evidence fusion |
+| `Agents/uncertainty_agent.py` | Uncertainty estimation |
+| `Agents/doctor_agent.py` | Triage guidance |
+| `Agents/report_agent.py` | Structured report generation |
+| `utils/explainability.py` | Heatmap generation and explainability |
+| `models/` | Trained model artifacts |
 
-## Local Run
+## Technologies Used
+
+- Python
+- Streamlit
+- Machine Learning
+- Artificial Intelligence
+- Image Processing
+- Multimodal AI
+- GitHub
+
+## Run Locally
+
+Clone the repository:
 
 ```bash
-python3 -m venv venv
-source venv/bin/activate
+git clone https://github.com/Khushiraghav12/MediAgent-AI.git
+cd MediAgent-AI
+```
+
+Install dependencies:
+
+```bash
 pip install -r requirements.txt
+```
+
+Run the application:
+
+```bash
 streamlit run app.py
 ```
 
-Then open:
+Open the local application at:
 
 ```text
 http://localhost:8501
@@ -50,70 +76,25 @@ http://localhost:8501
 
 ## Streamlit Deployment
 
-This repository is ready to deploy on Streamlit Community Cloud.
+The application is deployed using Streamlit Community Cloud.
 
-Settings to use:
+Deployment configuration:
 
-- Repository: `kritika038/Agentic-AI-for-Multimodal-Medical-Diagnosis`
-- Branch: `main`
-- Main file path: `app.py`
-- Python version: use the version in `runtime.txt`
+- **Repository:** `Khushiraghav12/MediAgent-AI`
+- **Branch:** `main`
+- **Main file:** `app.py`
+- **Deployment platform:** Streamlit Community Cloud
 
-## GitHub Pages Landing Page
+## Project Workflow
 
-This repo now includes a static landing page in `docs/`.
-
-If you want to publish it with GitHub Pages:
-
-1. Open the repository on GitHub.
-2. Go to `Settings -> Pages`.
-3. Under `Build and deployment`, choose:
-   - `Source`: `Deploy from a branch`
-   - `Branch`: `main`
-   - `Folder`: `/docs`
-4. Save.
-
-The expected site URL will be:
-
-```text
-https://kritika038.github.io/Agentic-AI-for-Multimodal-Medical-Diagnosis/
-```
-
-## Important Note About Privacy
-
-If you want both:
-
-- a private repository
-- and a GitHub Pages site
-
-that depends on your GitHub plan.
-
-According to GitHub Docs, GitHub Pages works:
-
-- on public repositories with GitHub Free
-- on public and private repositories with GitHub Pro, Team, Enterprise Cloud, or Enterprise Server
-
-Source:
-- https://docs.github.com/en/pages/getting-started-with-github-pages/using-submodules-with-github-pages
-
-So if your account is on GitHub Free, you will usually need:
-
-- either a public repo for GitHub Pages
-- or a paid GitHub plan to keep the repo private and still use Pages
-
-## How To Make The Repo Private
-
-GitHub repo visibility must be changed in GitHub settings:
-
-1. Open the repository on GitHub.
-2. Go to `Settings`.
-3. Scroll to `Danger Zone`.
-4. Click `Change visibility`.
-5. Choose `Make private`.
-
-GitHub Docs:
-- https://docs.github.com/articles/making-a-private-repository-public
+1. Patient information and clinical notes are entered.
+2. A chest X-ray image is uploaded.
+3. Clinical measurements are provided.
+4. Specialized agents analyze the available information.
+5. Imaging and clinical evidence are combined.
+6. Uncertainty estimation and triage guidance are generated.
+7. A structured result and explainability information are displayed.
 
 ## Disclaimer
 
-This project is for education, research, and demonstration only. It is not a medical device and should not be used as a standalone diagnostic system.
+MediAgent AI is developed strictly for academic, educational, research, and demonstration purposes. It is an experimental research prototype and is not a clinically validated medical device. It must not be used as a substitute for professional medical advice, diagnosis, or treatment.
