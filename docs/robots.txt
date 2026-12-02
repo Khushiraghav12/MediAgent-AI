@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://khushiraghav12.github.io/MediAgent-AI/sitemap.xml
