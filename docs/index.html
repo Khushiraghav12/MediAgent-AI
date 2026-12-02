@@ -1,1 +1,449 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>MediAgent AI | Multimodal Medical Diagnosis</title>
+
+  <meta name="description" content="Explore MediAgent AI, an academic research project combining chest X-ray analysis, diabetes risk assessment, and specialized AI agents for multimodal healthcare research.">
+
+  <meta name="keywords" content="AI in healthcare, multimodal AI in healthcare, AI-powered medical diagnosis, Agentic AI">
+
+  <meta name="author" content="Khushi Raghav">
+
+  <meta property="og:title" content="MediAgent AI">
+  <meta property="og:description" content="Agentic AI for Multimodal Medical Diagnosis">
+  <meta property="og:type" content="website">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #071426;
+      color: #edf5ff;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #0d1d33;
+      padding: 18px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      border-bottom: 1px solid #203752;
+    }
+
+    .logo {
+      font-size: 25px;
+      font-weight: bold;
+      color: #55d6d0;
+    }
+
+    nav a {
+      color: #e6efff;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #55d6d0;
+    }
+
+    .hero {
+      padding: 100px 8%;
+      text-align: center;
+      background: linear-gradient(135deg, #102c4c, #071426);
+    }
+
+    .tag {
+      display: inline-block;
+      color: #55d6d0;
+      border: 1px solid #287b82;
+      border-radius: 30px;
+      padding: 7px 18px;
+      margin-bottom: 22px;
+      font-size: 13px;
+      letter-spacing: 1px;
+    }
+
+    .hero h1 {
+      font-size: clamp(32px, 5vw, 55px);
+      line-height: 1.2;
+      margin-bottom: 22px;
+    }
+
+    .hero p {
+      max-width: 780px;
+      margin: auto;
+      color: #c1d1e5;
+      font-size: 18px;
+    }
+
+    .buttons {
+      margin-top: 32px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 13px 25px;
+      margin: 8px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      background: #35c6bd;
+      color: #071426;
+    }
+
+    .btn.secondary {
+      background: transparent;
+      border: 1px solid #55d6d0;
+      color: #55d6d0;
+    }
+
+    section {
+      padding: 75px 8%;
+    }
+
+    .section-title {
+      font-size: 32px;
+      text-align: center;
+      margin-bottom: 18px;
+      color: #55d6d0;
+    }
+
+    .section-intro {
+      text-align: center;
+      max-width: 800px;
+      margin: 0 auto 40px;
+      color: #bdcce0;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
+      margin-top: 35px;
+    }
+
+    .card {
+      background: #10243d;
+      border: 1px solid #263e5b;
+      border-radius: 14px;
+      padding: 25px;
+    }
+
+    .card h3 {
+      color: #55d6d0;
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      color: #c1d1e5;
+      font-size: 15px;
+    }
+
+    .workflow {
+      max-width: 850px;
+      margin: auto;
+    }
+
+    .workflow-item {
+      padding: 20px;
+      margin: 15px 0;
+      background: #10243d;
+      border-left: 4px solid #35c6bd;
+      border-radius: 8px;
+    }
+
+    .workflow-item h3 {
+      color: #55d6d0;
+    }
+
+    .project-info {
+      text-align: center;
+      background: #10243d;
+      border-radius: 14px;
+      padding: 35px;
+      max-width: 850px;
+      margin: auto;
+    }
+
+    .disclaimer {
+      background: #2b2027;
+      border: 1px solid #75434b;
+      border-radius: 10px;
+      padding: 22px;
+      color: #f4c8ce;
+      margin-top: 30px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 8%;
+      background: #0d1d33;
+      color: #aebed2;
+      border-top: 1px solid #203752;
+    }
+
+    footer a {
+      color: #55d6d0;
+      text-decoration: none;
+    }
+
+    @media (max-width: 650px) {
+      header {
+        justify-content: center;
+      }
+
+      nav {
+        text-align: center;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 5px 8px;
+      }
+
+      .hero {
+        padding: 70px 6%;
+      }
+
+      section {
+        padding: 55px 6%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">✚ MediAgent AI</div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#features">Features</a>
+    <a href="#workflow">Workflow</a>
+    <a href="#team">Project Team</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="tag">AGENTIC AI IN HEALTHCARE</div>
+
+  <h1>Multimodal AI for Smarter Healthcare Research</h1>
+
+  <p>
+    Discover MediAgent AI, an academic research project that
+    combines chest X-ray analysis and clinical data assessment
+    through specialized AI agents. Explore how multimodal
+    artificial intelligence can support structured medical
+    insights, risk assessment, and explainable healthcare research.
+  </p>
+
+  <div class="buttons">
+    <a class="btn"
+       href="https://mediagent-nfumt38ewcnjtwdukcr3pm.streamlit.app/"
+       target="_blank" rel="noopener">
+       Explore Live Demo
+    </a>
+
+    <a class="btn secondary"
+       href="https://github.com/Khushiraghav12/MediAgent-AI"
+       target="_blank" rel="noopener">
+       View GitHub Repository
+    </a>
+  </div>
+</section>
+
+<section id="about">
+  <h2 class="section-title">About MediAgent AI</h2>
+
+  <p class="section-intro">
+    MediAgent AI is an Agentic AI-based multimodal healthcare
+    research project designed to organize different stages of
+    medical data analysis through specialized agents.
+  </p>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Our Vision</h3>
+      <p>
+        Explore how multiple AI agents can coordinate imaging
+        and clinical data analysis in a structured workflow.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Our Approach</h3>
+      <p>
+        Combine chest X-ray screening, clinical risk estimation,
+        evidence fusion, and uncertainty assessment.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Our Goal</h3>
+      <p>
+        Build an explainable academic prototype that demonstrates
+        multimodal AI workflows in healthcare research.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <h2 class="section-title">Key Features</h2>
+
+  <p class="section-intro">
+    The project uses specialized modules to analyze different
+    types of healthcare information.
+  </p>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Chest X-ray Analysis</h3>
+      <p>
+        Performs pneumonia-oriented screening using an uploaded
+        chest X-ray image.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Region Localization</h3>
+      <p>
+        Identifies a suspicious region in the X-ray as part of
+        the image analysis workflow.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Severity Estimation</h3>
+      <p>
+        Estimates radiographic severity using the project's
+        image analysis pipeline.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Diabetes Risk Assessment</h3>
+      <p>
+        Estimates diabetes-related risk from structured
+        clinical measurements.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Explainability</h3>
+      <p>
+        Provides a visual heatmap and supporting context
+        for the analysis.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Uncertainty Assessment</h3>
+      <p>
+        Includes uncertainty estimation and triage-oriented
+        reporting in the workflow.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="workflow">
+  <h2 class="section-title">How MediAgent AI Works</h2>
+
+  <p class="section-intro">
+    A coordinated workflow connects specialized agents
+    to produce a structured research output.
+  </p>
+
+  <div class="workflow">
+
+    <div class="workflow-item">
+      <h3>01. Patient Input</h3>
+      <p>Collect the chest X-ray image and clinical information.</p>
+    </div>
+
+    <div class="workflow-item">
+      <h3>02. Image Screening</h3>
+      <p>Analyze the uploaded image through the diagnosis module.</p>
+    </div>
+
+    <div class="workflow-item">
+      <h3>03. Clinical Risk Assessment</h3>
+      <p>Estimate diabetes-related risk from clinical measurements.</p>
+    </div>
+
+    <div class="workflow-item">
+      <h3>04. Evidence Fusion</h3>
+      <p>Combine imaging and clinical evidence through the fusion module.</p>
+    </div>
+
+    <div class="workflow-item">
+      <h3>05. Uncertainty and Reporting</h3>
+      <p>Generate uncertainty information and a structured report.</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="team">
+  <h2 class="section-title">Project Information</h2>
+
+  <div class="project-info">
+    <h3>MediAgent AI</h3>
+    <p><strong>Project:</strong> Agentic AI for Multimodal Medical Diagnosis</p>
+    <p><strong>Student:</strong> Khushi Raghav</p>
+    <p><strong>Institution:</strong> Bennett University</p>
+    <p><strong>Course:</strong> AI in Healthcare</p>
+
+    <div class="buttons">
+      <a class="btn"
+         href="https://github.com/Khushiraghav12/MediAgent-AI"
+         target="_blank" rel="noopener">
+         Explore Source Code
+      </a>
+    </div>
+  </div>
+
+  <div class="disclaimer">
+    <strong>Research Disclaimer:</strong>
+    MediAgent AI is an academic research and demonstration
+    prototype. It is not a validated medical device and must
+    not be used for clinical diagnosis, treatment decisions,
+    or as a substitute for qualified medical professionals.
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p>© 2026 MediAgent AI | Academic Healthcare AI Research Project</p>
+  <p>
+    <a href="https://github.com/Khushiraghav12/MediAgent-AI"
+       target="_blank" rel="noopener">GitHub</a>
+    |
+    <a href="https://mediagent-nfumt38ewcnjtwdukcr3pm.streamlit.app/"
+       target="_blank" rel="noopener">Live Demo</a>
+  </p>
+</footer>
+
+</body>
+</html>
+
